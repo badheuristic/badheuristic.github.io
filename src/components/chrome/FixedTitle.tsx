@@ -11,9 +11,9 @@ type Line = { text: ReactNode; faint?: boolean; small?: boolean }
 
 const TITLES: Record<SectionId, Line[]> = {
   home: [{ text: site.greeting, faint: true, small: true }, { text: <Name /> }],
-  projects: [{ text: 'projects', faint: true }],
-  about: [{ text: 'about', faint: true }],
-  // The contact card speaks for itself.
+  // Only Home has a title: the greeting and the name.
+  projects: [],
+  about: [],
   contact: [],
 }
 
@@ -23,8 +23,8 @@ const TITLES: Record<SectionId, Line[]> = {
 const belowViewport = (title: HTMLElement) => window.innerHeight - title.getBoundingClientRect().top
 
 /**
- * Large title fixed at the bottom left, behind the content. Its lines drop out of
- * the bottom of the viewport and the next section's rise back in from there.
+ * Home's greeting and name, fixed at the bottom left, behind the content. The lines drop
+ * out of the bottom of the viewport on leaving Home and rise back in on return.
  */
 export function FixedTitle() {
   const active = useActiveSection()
@@ -47,7 +47,7 @@ export function FixedTitle() {
       return
     }
     if (reducedMotion) return
-    // Nothing to drop out (Contact has no title): swap straight away.
+    // Nothing to drop out (only Home has a title): swap straight away.
     if (lines.length === 0) {
       const call = gsap.delayedCall(0, () => setShown(active))
       return () => {
