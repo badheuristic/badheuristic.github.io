@@ -3,7 +3,7 @@ export const MAX_WAIT_MS = 8000
 
 /** The three text weights, loaded. */
 export const fontsReady = Promise.all(
-  ['300', '400', '500'].map((weight) => document.fonts.load(`${weight} 1em "Iosevka Aile"`)),
+  ['300', '400', '500'].map((weight) => document.fonts.load(`${weight} 1em "Inter"`)),
 ).then(() => {})
 
 /** Resolves when `ready` does, or after MAX_WAIT_MS, whichever is first. Never rejects. */

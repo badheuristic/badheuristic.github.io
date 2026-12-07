@@ -3,8 +3,8 @@ import styles from './Logo.module.css'
 export function Logo() {
   return (
     <a href="#home" className={styles.logo} aria-label="Home">
-      ch<span className={styles.brace}>{'{'}</span>
-      {/* Drawn instead of typed: Iosevka Aile renders ✱ as a dot. */}
+      <span className={styles.brace}>{'{'}</span>
+      {/* Drawn instead of typed, so the star is the same in any font. */}
       <svg className={styles.star} viewBox="-10 -10 20 20" aria-hidden="true">
         <g stroke="currentColor" strokeWidth="3.4">
           <line x1="0" y1="-9" x2="0" y2="9" />

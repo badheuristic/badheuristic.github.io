@@ -19,9 +19,9 @@
   --mascot-ink: #f5f5f5;
 
   /* Type */
-  --font: 'Iosevka Aile', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  /* Standard Iosevka is reserved for code (blog later). Import @fontsource/iosevka where it's used. */
-  --font-code: 'Iosevka', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* JetBrains Mono is for code, which only the blog has; nothing here loads it. */
+  --font-code: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   --weight-light: 300;
   --weight-regular: 400;
   --weight-medium: 500;

@@ -2,7 +2,6 @@
   display: inline-flex;
   align-items: baseline;
   font-size: var(--text-base);
-  font-weight: var(--weight-medium);
 }
 
 .brace {
