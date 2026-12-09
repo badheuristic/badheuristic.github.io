@@ -277,7 +277,9 @@ Mechanics first. Content is placeholder until the site's behavior is done:
   build shows only `components/construction/UnderConstruction.tsx`: the header, the
   particles, a short note with a link to the blog, a row of squares being laid, and
   "under construction" as wide as the page. `main.tsx` loads it or the app, never both,
-  so the page doesn't fetch the mascot. `bun dev` shows the real site; add
+  so the page doesn't fetch the mascot. On the live site, `?preview=<key>` shows the real
+  site and remembers it in that browser (`?lock` forgets it); `lib/preview.ts` keeps only
+  the key's SHA-256. `bun dev` shows the real site; add
   `?construction` to the URL to see the page. GitHub Pages deploys on every push to
   `main` (`.github/workflows/deploy.yml`), and every other address gets the same page.
 
